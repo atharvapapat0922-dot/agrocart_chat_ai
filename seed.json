@@ -1,0 +1,382 @@
+{
+ "products": [
+  {
+   "id": 1,
+   "cat": "seeds",
+   "emoji": "🌾",
+   "name": {
+    "en": "Wheat Seeds (10 kg)",
+    "hi": "गेहूं के बीज (10 किग्रा)",
+    "mr": "गहू बियाणे (10 किलो)"
+   },
+   "price": 650
+  },
+  {
+   "id": 2,
+   "cat": "seeds",
+   "emoji": "🌽",
+   "name": {
+    "en": "Hybrid Maize Seeds (4 kg)",
+    "hi": "हाइब्रिड मक्का बीज (4 किग्रा)",
+    "mr": "संकरित मका बियाणे (4 किलो)"
+   },
+   "price": 820
+  },
+  {
+   "id": 3,
+   "cat": "seeds",
+   "emoji": "🍅",
+   "name": {
+    "en": "Tomato Seeds (50 g)",
+    "hi": "टमाटर के बीज (50 ग्राम)",
+    "mr": "टोमॅटो बियाणे (50 ग्रॅम)"
+   },
+   "price": 450
+  },
+  {
+   "id": 4,
+   "cat": "seeds",
+   "emoji": "🌶️",
+   "name": {
+    "en": "Chilli Seeds (50 g)",
+    "hi": "मिर्च के बीज (50 ग्राम)",
+    "mr": "मिरची बियाणे (50 ग्रॅम)"
+   },
+   "price": 380
+  },
+  {
+   "id": 5,
+   "cat": "fertilizers",
+   "emoji": "🧪",
+   "name": {
+    "en": "Urea (45 kg bag)",
+    "hi": "यूरिया (45 किग्रा बोरी)",
+    "mr": "युरिया (45 किलो पोते)"
+   },
+   "price": 270
+  },
+  {
+   "id": 6,
+   "cat": "fertilizers",
+   "emoji": "🧪",
+   "name": {
+    "en": "DAP (50 kg bag)",
+    "hi": "डीएपी (50 किग्रा बोरी)",
+    "mr": "डीएपी (50 किलो पोते)"
+   },
+   "price": 1350
+  },
+  {
+   "id": 7,
+   "cat": "fertilizers",
+   "emoji": "🌱",
+   "name": {
+    "en": "Vermicompost (25 kg)",
+    "hi": "वर्मी कम्पोस्ट (25 किग्रा)",
+    "mr": "गांडूळ खत (25 किलो)"
+   },
+   "price": 420
+  },
+  {
+   "id": 8,
+   "cat": "fertilizers",
+   "emoji": "🍃",
+   "name": {
+    "en": "Neem Cake (10 kg)",
+    "hi": "नीम खली (10 किग्रा)",
+    "mr": "निंबोळी पेंड (10 किलो)"
+   },
+   "price": 360
+  },
+  {
+   "id": 9,
+   "cat": "tools",
+   "emoji": "⛏️",
+   "name": {
+    "en": "Hand Hoe (Kudali)",
+    "hi": "कुदाल",
+    "mr": "कुदळ"
+   },
+   "price": 320
+  },
+  {
+   "id": 10,
+   "cat": "tools",
+   "emoji": "✂️",
+   "name": {
+    "en": "Pruning Shears",
+    "hi": "कटाई कैंची",
+    "mr": "छाटणी कात्री"
+   },
+   "price": 240
+  },
+  {
+   "id": 11,
+   "cat": "tools",
+   "emoji": "💦",
+   "name": {
+    "en": "Knapsack Sprayer (16 L)",
+    "hi": "स्प्रेयर पंप (16 लीटर)",
+    "mr": "फवारणी पंप (16 लिटर)"
+   },
+   "price": 1850
+  },
+  {
+   "id": 12,
+   "cat": "tools",
+   "emoji": "🪣",
+   "name": {
+    "en": "Drip Irrigation Kit (1 acre)",
+    "hi": "ड्रिप सिंचाई किट (1 एकड़)",
+    "mr": "ठिबक सिंचन किट (1 एकर)"
+   },
+   "price": 9800
+  },
+  {
+   "id": 13,
+   "cat": "medicines",
+   "emoji": "🐛",
+   "name": {
+    "en": "Insecticide - Imidacloprid (250 ml)",
+    "hi": "कीटनाशक - इमिडाक्लोप्रिड (250 मिली)",
+    "mr": "कीटकनाशक - इमिडाक्लोप्रिड (250 मिली)"
+   },
+   "price": 540
+  },
+  {
+   "id": 14,
+   "cat": "medicines",
+   "emoji": "🍄",
+   "name": {
+    "en": "Fungicide - Mancozeb (500 g)",
+    "hi": "फफूंदनाशक - मैन्कोज़ेब (500 ग्राम)",
+    "mr": "बुरशीनाशक - मॅन्कोझेब (500 ग्रॅम)"
+   },
+   "price": 310
+  },
+  {
+   "id": 15,
+   "cat": "medicines",
+   "emoji": "🌿",
+   "name": {
+    "en": "Weedicide - Glyphosate (1 L)",
+    "hi": "खरपतवारनाशक - ग्लाइफोसेट (1 लीटर)",
+    "mr": "तणनाशक - ग्लायफोसेट (1 लिटर)"
+   },
+   "price": 690
+  },
+  {
+   "id": 16,
+   "cat": "medicines",
+   "emoji": "💊",
+   "name": {
+    "en": "Plant Growth Booster (500 ml)",
+    "hi": "पौध वृद्धि टॉनिक (500 मिली)",
+    "mr": "वाढ वर्धक टॉनिक (500 मिली)"
+   },
+   "price": 480
+  },
+  {
+   "id": 17,
+   "cat": "medicines",
+   "emoji": "🐄",
+   "name": {
+    "en": "Cattle Mineral Mixture (5 kg)",
+    "hi": "पशु खनिज मिश्रण (5 किग्रा)",
+    "mr": "जनावरांसाठी खनिज मिश्रण (5 किलो)"
+   },
+   "price": 720
+  },
+  {
+   "id": 18,
+   "cat": "medicines",
+   "emoji": "🐐",
+   "name": {
+    "en": "Livestock Dewormer (100 ml)",
+    "hi": "पशु कृमिनाशक (100 मिली)",
+    "mr": "जनावरांसाठी जंतनाशक (100 मिली)"
+   },
+   "price": 260
+  }
+ ],
+ "reels": [
+  {
+   "id": 1,
+   "type": "tip",
+   "emoji": "🌧️",
+   "title": {
+    "en": "Save water with drip irrigation",
+    "hi": "ड्रिप सिंचाई से पानी बचाएं",
+    "mr": "ठिबक सिंचनाने पाणी वाचवा"
+   },
+   "query": "drip irrigation farming tips",
+   "video": "videos/drip-irrigation.mp4"
+  },
+  {
+   "id": 2,
+   "type": "trick",
+   "emoji": "🌱",
+   "title": {
+    "en": "Make vermicompost at home",
+    "hi": "घर पर वर्मी कम्पोस्ट बनाएं",
+    "mr": "घरी गांडूळ खत बनवा"
+   },
+   "query": "vermicompost making at home",
+   "video": "videos/vermicompost.mp4"
+  },
+  {
+   "id": 3,
+   "type": "product",
+   "emoji": "💦",
+   "title": {
+    "en": "How to use a knapsack sprayer",
+    "hi": "स्प्रेयर पंप कैसे चलाएं",
+    "mr": "फवारणी पंप कसा वापरावा"
+   },
+   "query": "knapsack sprayer how to use",
+   "video": "videos/sprayer.mp4"
+  },
+  {
+   "id": 4,
+   "type": "tip",
+   "emoji": "🐛",
+   "title": {
+    "en": "Natural pest control with neem",
+    "hi": "नीम से प्राकृतिक कीट नियंत्रण",
+    "mr": "निंबोळी अर्काने कीड नियंत्रण"
+   },
+   "query": "neem pest control farming",
+   "video": "videos/neem.mp4"
+  },
+  {
+   "id": 5,
+   "type": "trick",
+   "emoji": "🍅",
+   "title": {
+    "en": "Grow more tomatoes: staking trick",
+    "hi": "ज्यादा टमाटर: बांस सहारा तरकीब",
+    "mr": "जास्त टोमॅटो: काठी आधार युक्ती"
+   },
+   "query": "tomato staking trick",
+   "video": "videos/tomato.mp4"
+  },
+  {
+   "id": 6,
+   "type": "product",
+   "emoji": "🌾",
+   "title": {
+    "en": "Choosing the right wheat seed",
+    "hi": "सही गेहूं बीज कैसे चुनें",
+    "mr": "योग्य गहू बियाणे कसे निवडावे"
+   },
+   "query": "wheat seed selection",
+   "video": "videos/wheat.mp4"
+  },
+  {
+   "id": 7,
+   "type": "tip",
+   "emoji": "🐄",
+   "title": {
+    "en": "Cattle care in summer",
+    "hi": "गर्मी में पशुओं की देखभाल",
+    "mr": "उन्हाळ्यात जनावरांची काळजी"
+   },
+   "query": "cattle care summer tips",
+   "video": "videos/cattle.mp4"
+  },
+  {
+   "id": 8,
+   "type": "trick",
+   "emoji": "🧪",
+   "title": {
+    "en": "Right way to apply fertilizer",
+    "hi": "खाद डालने का सही तरीका",
+    "mr": "खत देण्याची योग्य पद्धत"
+   },
+   "query": "fertilizer application method",
+   "video": "videos/fertilizer.mp4"
+  }
+ ],
+ "rentals": [
+  {
+   "id": 1,
+   "emoji": "🚜",
+   "name": {
+    "en": "Tractor (50 HP)",
+    "hi": "ट्रैक्टर (50 एचपी)",
+    "mr": "ट्रॅक्टर (50 एचपी)"
+   },
+   "perDay": 2500
+  },
+  {
+   "id": 2,
+   "emoji": "🌀",
+   "name": {
+    "en": "Rotavator",
+    "hi": "रोटावेटर",
+    "mr": "रोटाव्हेटर"
+   },
+   "perDay": 1200
+  },
+  {
+   "id": 3,
+   "emoji": "🌾",
+   "name": {
+    "en": "Combine Harvester",
+    "hi": "कंबाइन हार्वेस्टर",
+    "mr": "कंबाईन हार्वेस्टर"
+   },
+   "perDay": 6000
+  },
+  {
+   "id": 4,
+   "emoji": "💧",
+   "name": {
+    "en": "Water Pump (5 HP)",
+    "hi": "पानी पंप (5 एचपी)",
+    "mr": "पाणी पंप (5 एचपी)"
+   },
+   "perDay": 500
+  },
+  {
+   "id": 5,
+   "emoji": "🛸",
+   "name": {
+    "en": "Drone Sprayer",
+    "hi": "ड्रोन स्प्रेयर",
+    "mr": "ड्रोन फवारणी"
+   },
+   "perDay": 1800
+  },
+  {
+   "id": 6,
+   "emoji": "🪚",
+   "name": {
+    "en": "Seed Drill",
+    "hi": "सीड ड्रिल",
+    "mr": "सीड ड्रिल (पेरणी यंत्र)"
+   },
+   "perDay": 900
+  },
+  {
+   "id": 7,
+   "emoji": "🚛",
+   "name": {
+    "en": "Trolley",
+    "hi": "ट्रॉली",
+    "mr": "ट्रॉली"
+   },
+   "perDay": 700
+  },
+  {
+   "id": 8,
+   "emoji": "🔧",
+   "name": {
+    "en": "Power Tiller",
+    "hi": "पावर टिलर",
+    "mr": "पावर टिलर"
+   },
+   "perDay": 1000
+  }
+ ]
+}
